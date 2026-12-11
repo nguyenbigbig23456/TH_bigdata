@@ -1,0 +1,11 @@
+# Bài tập 19: Cấp phát tài nguyên khi gửi ứng dụng (chạy lần lượt 3 lệnh sau trong PowerShell)
+
+# Cấu hình (a): 512MB RAM, 2 cores
+docker exec -it spark-master /opt/spark/bin/spark-submit --master spark://spark-master:7077 --executor-memory 512m --total-executor-cores 2 /opt/spark-apps/wc_app.py /data/text /data/wc_out_19a
+
+# Cấu hình (b): 1GB RAM, 4 cores
+docker exec -it spark-master /opt/spark/bin/spark-submit --master spark://spark-master:7077 --executor-memory 1g --total-executor-cores 4 /opt/spark-apps/wc_app.py /data/text /data/wc_out_19b
+
+# Cấu hình (c): Yêu cầu RAM vượt quá SPARK_WORKER_MEMORY (mỗi Worker chỉ có 2g, ta yêu cầu 4g)
+# Mở http://localhost:8080 sẽ thấy ứng dụng bị treo ở trạng thái WAITING mãi (nhấn Ctrl+C để dừng sau khi chụp ảnh)
+docker exec -it spark-master /opt/spark/bin/spark-submit --master spark://spark-master:7077 --executor-memory 4g --total-executor-cores 2 /opt/spark-apps/wc_app.py /data/text /data/wc_out_19c

@@ -1,0 +1,1 @@
+Spark SQL and DataFrame API simplify big data queries with optimized execution plans and clean syntax.

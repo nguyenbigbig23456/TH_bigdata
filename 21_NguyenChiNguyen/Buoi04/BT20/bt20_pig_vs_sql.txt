@@ -1,0 +1,16 @@
+BÀI TẬP 20: ĐỐI CHIẾU PIG LATIN VÀ SQL (5 TRUY VẤN)
+1. Lọc chuyến bay bị hủy:
+   - Pig: canc = FILTER dataset BY Cancelled == '1';
+   - SQL: SELECT * FROM flights WHERE Cancelled = '1';
+2. Đếm số chuyến bay theo hãng:
+   - Pig: g = GROUP dataset BY UniqueCarrier; res = FOREACH g GENERATE group, COUNT_STAR(dataset);
+   - SQL: SELECT UniqueCarrier, COUNT(*) FROM flights GROUP BY UniqueCarrier;
+3. Tính độ trễ trung bình theo ngày trong tuần:
+   - Pig: g = GROUP valid BY DayOfWeek; res = FOREACH g GENERATE group, AVG(valid.ArrDelay);
+   - SQL: SELECT DayOfWeek, AVG(ArrDelay) FROM flights WHERE ArrDelay IS NOT NULL GROUP BY DayOfWeek;
+4. Top 10 sân bay đến đông nhất:
+   - Pig: ord = ORDER dst_cnt BY NFlights DESC; top10 = LIMIT ord 10;
+   - SQL: SELECT Dest, COUNT(*) AS n FROM flights GROUP BY Dest ORDER BY n DESC LIMIT 10;
+5. Ghép bảng hãng bay với danh mục carriers:
+   - Pig: j = JOIN car_best5 BY Carrier, carriers BY Code;
+   - SQL: SELECT * FROM car_best5 JOIN carriers ON car_best5.Carrier = carriers.Code;

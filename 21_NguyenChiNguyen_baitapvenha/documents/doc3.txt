@@ -1,0 +1,1 @@
+Big data processing requires high scalability, fault tolerance, and memory-centric storage mechanisms.

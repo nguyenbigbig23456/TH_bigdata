@@ -1,0 +1,44 @@
+services:
+  hadoop-master:
+    build: .
+    image: bigdata-hadoop-spark:3.3.6
+    container_name: hadoop-master
+    hostname: hadoop-master
+    ports:
+      - "9870:9870"
+      - "8088:8088"
+      - "8080:8080"
+      - "7077:7077"
+      - "4040:4040"
+      - "18080:18080"
+      - "19888:19888"
+    networks:
+      - hadoop-net
+
+  hadoop-slave1:
+    image: bigdata-hadoop-spark:3.3.6
+    pull_policy: never
+    container_name: hadoop-slave1
+    hostname: hadoop-slave1
+    ports:
+      - "8081:8081"
+    networks:
+      - hadoop-net
+    depends_on:
+      - hadoop-master
+
+  hadoop-slave2:
+    image: bigdata-hadoop-spark:3.3.6
+    pull_policy: never
+    container_name: hadoop-slave2
+    hostname: hadoop-slave2
+    ports:
+      - "8082:8081"
+    networks:
+      - hadoop-net
+    depends_on:
+      - hadoop-master
+
+networks:
+  hadoop-net:
+    driver: bridge

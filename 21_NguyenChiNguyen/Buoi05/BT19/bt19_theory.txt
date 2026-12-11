@@ -1,0 +1,5 @@
+BÀI TẬP 19: CÂU HỎI LÝ THUYẾT SPARK MLLIB
+(a) Vai trò của StringIndexer, VectorAssembler và Pipeline trong Spark ML.
+(b) Vì sao accuracy không đủ để đánh giá khi các lớp mất cân bằng.
+(c) Khác nhau giữa chế độ local[*] và chế độ cluster khi chạy cùng một chương trình.
+(Nội dung trả lời chi tiết ~0.5 trang mỗi câu được trình bày đầy đủ trong baocao.docx).

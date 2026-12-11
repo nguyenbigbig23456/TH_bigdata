@@ -1,0 +1,10 @@
+BÀI TẬP 7: CÁC GIAO DIỆN WEB CỦA CỤM HADOOP - YARN - SPARK
+---------------------------------------------------------------------------
+1. NameNode (HDFS)         | Cổng 9870 | hadoop-master | Dung lượng, Live DataNode, duyệt tệp HDFS
+2. ResourceManager (YARN)  | Cổng 8088 | hadoop-master | Active Nodes, ứng dụng MapReduce & Spark trên YARN
+3. Spark Master            | Cổng 8080 | hadoop-master | Alive Workers, Cores/RAM, ứng dụng Spark Standalone
+4. Spark Worker            | Cổng 8081 | hadoop-slave1/2 | Tài nguyên Worker, các Executor đang/đã chạy
+
+Giải thích: Ứng dụng Spark chạy ở chế độ Standalone dùng trình quản lý cụm riêng
+(Spark Master ở cổng 7077/8080), không xin container qua YARN ResourceManager,
+nên không xuất hiện trên trang ResourceManager (8088).

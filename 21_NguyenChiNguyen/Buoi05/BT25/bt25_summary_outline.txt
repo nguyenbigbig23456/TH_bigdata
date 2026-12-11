@@ -1,0 +1,3 @@
+BÀI TẬP 25: BÁO CÁO TỔNG HỢP (3-4 TRANG)
+Gồm: Mô tả dữ liệu, Tiền xử lý, Các mô hình, Kết quả (bảng & biểu đồ), Phân tích 5 hạn chế cốt lõi và Đề xuất hướng cải tiến.
+(Được trình bày đầy đủ, chi tiết 3-4 trang trong Buoi05/baocao.docx).

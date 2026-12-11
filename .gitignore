@@ -1,0 +1,17 @@
+# Large installers, archives, and generated big test data
+*.zip
+*.rar
+*.exe
+*.msi
+*.tar.gz
+buoi02/data/big_text_50mb.txt
+
+# Python & Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db

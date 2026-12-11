@@ -1,0 +1,1 @@
+Spark supports distributed computing and parallel processing across clusters of worker machines.

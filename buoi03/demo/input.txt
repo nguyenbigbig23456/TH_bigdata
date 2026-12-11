@@ -1,0 +1,3 @@
+Hadoop HDFS and YARN manage big data clusters
+Apache Spark runs fast on Standalone and on YARN
+Big data processing with Hadoop and Spark is powerful

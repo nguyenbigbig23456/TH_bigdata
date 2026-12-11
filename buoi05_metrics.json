@@ -1,0 +1,138 @@
+{
+  "bt01": {
+    "before": 20000,
+    "after": 19378,
+    "dropped": 622,
+    "pct": 3.11
+  },
+  "bt03": {
+    "n_cats": 10,
+    "n_brands": 70
+  },
+  "base_models": {
+    "dt": 0.614,
+    "rf": 0.6735,
+    "lr": 0.5576,
+    "lr_zoh": 0.7619,
+    "gbt_err": "An error occurred while calling o738.fit.",
+    "max_bins": 71,
+    "train_n": 15565,
+    "test_n": 3813
+  },
+  "bt04": {
+    "acc_10": 0.614,
+    "acc_5": 0.755
+  },
+  "bt05": [
+    {
+      "depth": 3,
+      "train": 0.5514,
+      "test": 0.5434
+    },
+    {
+      "depth": 5,
+      "train": 0.6297,
+      "test": 0.614
+    },
+    {
+      "depth": 10,
+      "train": 0.7757,
+      "test": 0.7259
+    }
+  ],
+  "bt06": {
+    "dt": [
+      0.614,
+      0.5599,
+      0.5545,
+      0.614
+    ],
+    "rf": [
+      0.6735,
+      0.6457,
+      0.6711,
+      0.6735
+    ]
+  },
+  "bt08": [
+    {
+      "numTrees": 10,
+      "acc": 0.6688,
+      "time": 0.49
+    },
+    {
+      "numTrees": 20,
+      "acc": 0.6735,
+      "time": 0.72
+    },
+    {
+      "numTrees": 50,
+      "acc": 0.6798,
+      "time": 1.23
+    }
+  ],
+  "bt09": {
+    "raw": 0.5576,
+    "scaled": 0.5576,
+    "zoh": 0.7619
+  },
+  "bt10": {
+    "accs": [
+      0.6735,
+      0.6859,
+      0.6856
+    ],
+    "mean": 0.6817,
+    "std": 0.0071
+  },
+  "bt11": {
+    "acc_leak": 0.6735,
+    "acc_ok": 0.6735,
+    "unseen": 0
+  },
+  "bt12": {
+    "median": 66.05,
+    "results": [
+      {
+        "model": "Decision Tree",
+        "auc": 0.7488,
+        "acc": 0.7338
+      },
+      {
+        "model": "Random Forest",
+        "auc": 0.7807,
+        "acc": 0.7241
+      },
+      {
+        "model": "Logistic Regression",
+        "auc": 0.7165,
+        "acc": 0.657
+      },
+      {
+        "model": "Gradient Boosted Trees",
+        "auc": 0.7874,
+        "acc": 0.7265
+      }
+    ]
+  },
+  "bt13": {
+    "avgMetrics": [
+      0.6909,
+      0.7687,
+      0.6919,
+      0.7714
+    ],
+    "best_trees": 50,
+    "best_depth": 10,
+    "test_acc": 0.7637,
+    "time": 54.2
+  },
+  "bt15": {
+    "local_runs": [
+      1.89,
+      1.79,
+      1.78
+    ],
+    "local_avg": 1.82
+  }
+}
